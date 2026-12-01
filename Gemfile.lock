@@ -1,5 +1,5 @@
 GIT
-  remote: git://github.com/hone/ruby-git.git
+  remote: https://github.com/hone/ruby-git.git
   revision: 264836fcff3c037d8d8fc44bd770b150b46fdc4e
   branch: master
   specs:
@@ -14,12 +14,13 @@ GEM
       multi_json (~> 1.3)
       thread_safe (~> 0.1)
       tzinfo (~> 0.3.37)
-    anvil-cli (0.16.1)
-      progress (~> 2.4.0)
-      rest-client (~> 1.6.7)
-      thor (~> 0.15.2)
+    anvil-cli (0.16.2)
+      progress (~> 2.4, >= 2.4.0)
+      rest-client (~> 1.6, >= 1.6.7)
+      thor (~> 0.15, >= 0.15.2)
     atomic (1.1.14)
     diff-lcs (1.1.3)
+    domain_name (0.7.20261117)
     excon (0.31.0)
     heroku-api (0.3.17)
       excon (~> 0.27)
@@ -33,8 +34,10 @@ GEM
       rrrretry (~> 1)
       thor (~> 0)
       threaded (~> 0)
+    http-cookie (1.1.6)
+      domain_name (~> 0.5)
     i18n (0.6.9)
-    mime-types (2.1)
+    mime-types (2.99.3)
     minitest (4.7.5)
     multi_json (1.8.4)
     netrc (0.7.7)
@@ -45,8 +48,10 @@ GEM
     rake (10.0.4)
     repl_runner (0.0.2)
       activesupport
-    rest-client (1.6.7)
-      mime-types (>= 1.16)
+    rest-client (1.8.0)
+      http-cookie (>= 1.0.2, < 2.0)
+      mime-types (>= 1.16, < 3.0)
+      netrc (~> 0.7)
     rrrretry (1.0.0)
     rspec (2.2.0)
       rspec-core (~> 2.2)
