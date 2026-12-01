@@ -1,5 +1,5 @@
 GIT
-  remote: git://github.com/hone/ruby-git.git
+  remote: https://github.com/hone/ruby-git.git
   revision: 264836fcff3c037d8d8fc44bd770b150b46fdc4e
   branch: master
   specs:
@@ -8,45 +8,58 @@ GIT
 GEM
   remote: https://rubygems.org/
   specs:
-    activesupport (4.0.2)
-      i18n (~> 0.6, >= 0.6.4)
-      minitest (~> 4.2)
-      multi_json (~> 1.3)
-      thread_safe (~> 0.1)
-      tzinfo (~> 0.3.37)
-    anvil-cli (0.16.1)
-      progress (~> 2.4.0)
-      rest-client (~> 1.6.7)
-      thor (~> 0.15.2)
-    atomic (1.1.14)
+    activesupport (8.0.5.2)
+      base64
+      benchmark (>= 0.3)
+      bigdecimal
+      concurrent-ruby (~> 1.0, >= 1.3.1)
+      connection_pool (>= 2.2.5)
+      drb
+      i18n (>= 1.6, < 2)
+      logger (>= 1.4.2)
+      minitest (>= 5.1)
+      securerandom (>= 0.3)
+      tzinfo (~> 2.0, >= 2.0.5)
+      uri (>= 0.13.1)
+    base64 (0.3.0)
+    benchmark (0.5.0)
+    bigdecimal (4.1.3)
+    concurrent-ruby (1.3.8)
+    connection_pool (3.0.3)
     diff-lcs (1.1.3)
+    drb (2.2.3)
     excon (0.31.0)
-    heroku-api (0.3.17)
-      excon (~> 0.27)
-      multi_json (~> 1.8.2)
-    heroku_hatchet (1.3.1)
-      activesupport (~> 4)
-      anvil-cli (~> 0)
+    heroics (0.1.4)
+      base64
+      excon
+      json
+      moneta
+      webrick
+    heroku_hatchet (7.3.0)
       excon (~> 0)
-      heroku-api (~> 0)
-      repl_runner (~> 0)
+      platform-api (~> 3)
       rrrretry (~> 1)
       thor (~> 0)
       threaded (~> 0)
-    i18n (0.6.9)
-    mime-types (2.1)
-    minitest (4.7.5)
-    multi_json (1.8.4)
+    i18n (1.15.2)
+      concurrent-ruby (~> 1.0)
+    json (3.2.0)
+    logger (1.7.0)
+    minitest (6.1.0)
+      drb (~> 2.0)
+      prism (>= 1.5, < 3)
+    moneta (1.0.0)
     netrc (0.7.7)
     parallel (0.6.5)
     parallel_tests (0.13.1)
       parallel
-    progress (2.4.0)
+    platform-api (3.9.1)
+      heroics (~> 0.1.1)
+      moneta (~> 1.0.0)
+      rate_throttle_client (~> 0.1.0)
+    prism (2.1.0)
     rake (10.0.4)
-    repl_runner (0.0.2)
-      activesupport
-    rest-client (1.6.7)
-      mime-types (>= 1.16)
+    rate_throttle_client (0.1.2)
     rrrretry (1.0.0)
     rspec (2.2.0)
       rspec-core (~> 2.2)
@@ -58,11 +71,13 @@ GEM
     rspec-mocks (2.13.1)
     rspec-retry (0.2.1)
       rspec
+    securerandom (0.4.1)
     thor (0.15.4)
-    thread_safe (0.1.3)
-      atomic
     threaded (0.0.1)
-    tzinfo (0.3.38)
+    tzinfo (2.0.6)
+      concurrent-ruby (~> 1.0)
+    uri (1.1.2)
+    webrick (1.9.2)
 
 PLATFORMS
   ruby
